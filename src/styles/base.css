@@ -1,0 +1,29 @@
+@import url("https://fonts.googleapis.com/css2?family=Maven+Pro:wght@400;500;600;700&display=swap");
+
+:root {
+  font-family: "Maven Pro", Arial, sans-serif;
+  color: #353a4d;
+  background: #f1f1f1;
+  font-synthesis: none;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+button,
+input {
+  font: inherit;
+}
+.container {
+  width: min(1760px, calc(100% - 72px));
+  margin: 0 auto;
+}
